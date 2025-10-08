@@ -1,0 +1,37 @@
+# ========================================
+# 🚀 CONFIGURACIÓN PARA NANAO USB 3.0
+# React + Vite + Netlify
+# ========================================
+
+[build]
+  # Carpeta de salida generada por "npm run build"
+  publish = "dist"
+  # Comando de build
+  command = "npm run build"
+
+[dev]
+  # Configuración del servidor local (para "netlify dev")
+  command = "npm run dev"
+  port = 5173
+  targetPort = 5173
+
+# ========================================
+# ⚙️ REDIRECCIONES
+# (Para manejar correctamente las rutas de React Router)
+# ========================================
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# ========================================
+# 🔒 CABECERAS OPCIONALES
+# (Puedes dejarlo así, o agregar seguridad extra)
+# ========================================
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

@@ -1,0 +1,1 @@
+import React from 'react'; export const Dialog = ({children, open})=> open? <div className='fixed inset-0 flex items-center justify-center z-50'> {children} </div> : null; export const DialogContent=(p)=> <div {...p}/>; export const DialogHeader=(p)=> <div {...p}/>; export const DialogTitle=(p)=> <h3 {...p}/>; export const DialogFooter=(p)=> <div {...p}/>;
